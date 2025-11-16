@@ -1,0 +1,132 @@
+/* General styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #141414;
+    color: #fff;
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+}
+
+h1, h2, h3, h4 {
+    margin-top: 0;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #111;
+}
+
+header .logo a {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+header nav ul {
+    display: flex;
+}
+
+header nav ul li {
+    margin-left: 20px;
+}
+
+/* Hero Slider */
+.hero-slider {
+    position: relative;
+    height: 600px;
+    overflow: hidden;
+}
+
+.hero-slider .slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    padding: 50px;
+    opacity: 0;
+    transition: opacity 1s;
+}
+
+.hero-slider .slide.active {
+    opacity: 1;
+}
+
+.hero-slider .slide-content {
+    max-width: 600px;
+}
+
+.hero-slider .slide-content h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-slider .slide-content a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #e50914;
+    border-radius: 5px;
+}
+
+/* Poster Grid */
+.poster-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 50px;
+}
+
+.poster-grid img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+/* Details Page */
+.movie-details, .series-details {
+    padding: 50px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.movie-details .details-content, .series-details .details-content {
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 50px;
+    border-radius: 10px;
+    max-width: 800px;
+}
+
+/* Admin Panel */
+.admin-panel {
+    padding: 50px;
+}
+
+.admin-panel table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.admin-panel th, .admin-panel td {
+    border: 1px solid #333;
+    padding: 10px;
+}
+
+.admin-panel a {
+    margin-right: 10px;
+}
